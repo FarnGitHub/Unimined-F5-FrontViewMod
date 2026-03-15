@@ -1,6 +1,5 @@
 package farn.frontview;
 
-import net.minecraft.client.Minecraft;
 import net.minecraft.src.*;
 import org.lwjgl.opengl.GL11;
 
@@ -13,7 +12,6 @@ public class FrontViewHelper {
     private static boolean photoMode = false;
     private static Class photoModeClass;
     private static final Map<String, Field> cachedFields = new HashMap<>();
-    public static boolean init = false;
 
     public static void handlePhotoModeCompatibility(GuiScreen screen) {
         if(isPhotoModeScreen(screen)) {
@@ -47,9 +45,7 @@ public class FrontViewHelper {
         }
     }
 
-    public static void init() {
-        if(init) return;
-        init = true;
+    static {
         try {
             photoModeClass = Class.forName("GuiPhotoMode");
             photoMode = photoModeClass != null;

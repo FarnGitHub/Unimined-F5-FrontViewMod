@@ -52,9 +52,4 @@ public class TransformEntityRenderer {
         EntityRendererImpl.impl.cloudFog = this.cloudFog;
         EntityRendererImpl.impl.run(f1);
     }
-
-    @CInject(method="<init>", target = @CTarget(value="INVOKE", target = "Lnet/minecraft/src/EntityRenderer;itemRenderer:Lnet/minecraft/src/ItemRenderer;"))
-    public void initFrontView(Minecraft mc, InjectionCallback callback) {
-        FrontViewHelper.init();
-    }
 }
