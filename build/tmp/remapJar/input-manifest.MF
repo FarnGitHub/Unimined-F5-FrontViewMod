@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+JarModAgent-Transforms: FrontViewMod.transform
+JarModAgent-Refmaps: FrontViewMod-refmap.json
+Fabric-Loom-Mixin-Remap-Type: mixin
+
