@@ -16,7 +16,7 @@ public class TransformEntityRenderer {
         return Helper.getYaw(living.rotationYaw);
     }
 
-    @CInject(method = "orientCamera", target = @CTarget(value = "INVOKE", target = "Lorg/lwjgl/opengl/GL11;glRotatef(FFFF)V", ordinal = 6))
+    @CInject(method = "orientCamera", target = @CTarget(value = "INVOKE", target = "Lorg/lwjgl/opengl/GL11;glRotatef(FFFF)V", ordinal = 7))
     public void glRotateCameraFix(float tickDelta, InjectionCallback ci) {
         Helper.flip180();
     }
