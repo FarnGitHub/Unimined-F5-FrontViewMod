@@ -1,2 +1,3 @@
 farn.frontview.transform.TransformMinecraft
 farn.frontview.transform.TransformEntityRenderer
+farn.frontview.transform.RenderManager
