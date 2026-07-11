@@ -17,7 +17,7 @@ public class TransformRenderManager {
     public float playerViewX;
 
     @CInline
-    @CInject(method = "cacheActiveRenderInfo", target = @CTarget("TAILS"))
+    @CInject(method = "cacheActiveRenderInfo", target = @CTarget("TAIL"))
     private void frontview_adjustAngles(InjectionCallback ci) {
         if (Helper.getMC().gameSettings != null && Helper.isFrontViewEnabled()) {
             this.playerViewY = Helper.getYaw(this.playerViewY);
