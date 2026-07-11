@@ -2,6 +2,7 @@ package farn.frontview.transform;
 
 import farn.frontview.Helper;
 import net.lenni0451.classtransform.InjectionCallback;
+import net.lenni0451.classtransform.annotations.CInline;
 import net.lenni0451.classtransform.annotations.CShadow;
 import net.lenni0451.classtransform.annotations.CTarget;
 import net.lenni0451.classtransform.annotations.CTransformer;
@@ -15,6 +16,7 @@ public class TransformRenderManager {
     @CShadow
     public float playerViewX;
 
+    @CInline
     @CInject(method = "cacheActiveRenderInfo", target = @CTarget("TAILS"))
     private void frontview_adjustAngles(InjectionCallback ci) {
         if (Helper.getMC().gameSettings != null && Helper.isFrontViewEnabled()) {
